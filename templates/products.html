@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Sản phẩm – Gemachem</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="menu">
+        <a href="/">TRANG CHỦ</a>
+<a href="/gioi-thieu">GIỚI THIỆU</a>
+<a class="active" href="/san-pham">SẢN PHẨM</a>
+
+    <a href="/dich-vu">DỊCH VỤ</a>
+<a href="/tin-tuc">TIN TỨC</a>
+
+        
+        
+
+    </div>
+</header>
+
+
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+    Trang chủ  >  Sản phẩm
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h3>SẢN PHẨM</h3>
+        <ul>
+            <li>Hóa chất</li>
+            <li>Phân bón</li>
+        </ul>
+
+        <h3>TIN NỔI BẬT</h3>
+        <ul class="news">
+            <li>Ngân hàng Nhà nước sẵn sàng bán ngoại tệ</li>
+            <li>4 cảnh báo cho nhà đầu tư shophouse</li>
+            <li>8 việc làm ở nhà vẫn nhận lương cao</li>
+        </ul>
+    </aside>
+
+    <!-- PRODUCT AREA -->
+    <section class="products">
+
+        <h2>HÓA CHẤT</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="{{ url_for('static', filename='img/hoachat1.jpg') }}">
+                <p>Potassium </p>
+            </div>
+
+            <div class="product-card">
+                <img src="{{ url_for('static', filename='img/hoachat2.jpg') }}">
+                <p>Axit Cromic (CrO3) Nga</p>
+            </div>
+
+            <div class="product-card">
+                <img src="{{ url_for('static', filename='img/hoachat3.jpg') }}">
+                <p>Axit Cromic (CrO3) Thổ Nhĩ Kì</p>
+            </div>
+            <div class="product-card">
+                <img src="{{ url_for('static', filename='img/hoachat4.jpg') }}">
+                <p>Chromic Acid (CrO3)</p>
+            </div>
+        </div>
+
+        <h2>PHÂN BÓN</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="{{ url_for('static', filename='img/phanbon1.jpg') }}">
+                <p>SODIUM CHLORATE</p>
+            </div>
+            <div class="product-card">
+                <img src="{{ url_for('static', filename='img/phanbon2.jpg') }}">
+                <p>SODIUM NITRATE(NANO3)</p>
+            </div>
+            <div class="product-card">
+                <img src="{{ url_for('static', filename='img/phanbon3.jpg') }}">
+                <p>SODIUM NITRITE(NANO2)</p>
+            </div>
+            <div class="product-card">
+                <img src="{{ url_for('static', filename='img/phanbon4.jpg') }}">
+                <p>POTASSIUM NITRATE </p>
+            </div>
+        </div>
+
+    </section>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>CÔNG TY CP GEMACHEM VIỆT NAM</p>
+    <p>© Gemachem</p>
+</footer>
+
+</body>
+</html>

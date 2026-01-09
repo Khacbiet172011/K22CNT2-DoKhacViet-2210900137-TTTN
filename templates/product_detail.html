@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ product.name }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="breadcrumb">
+    <a href="/">Trang chủ</a> > {{ product.name }}
+</div>
+
+<div class="detail-container">
+    <div class="detail-img">
+        <img src="{{ url_for('static', filename=product.img) }}">
+    </div>
+
+    <div class="detail-info">
+        <h1>{{ product.name }}</h1>
+        <p>{{ product.desc }}</p>
+        <button>Liên hệ báo giá</button>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Trang chủ – Gemachem</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- BANNER TRANG CHỦ -->
+<section class="home-banner-img">
+  <img src="{{ url_for('static', filename='img/index.jpg') }}" alt="Gemachem Banner">
+</section>
+<!-- HÌNH ẢNH HOẠT ĐỘNG / KHO HÀNG -->
+<section class="home-gallery">
+  <div class="gallery-item">
+    <img src="{{ url_for('static', filename='img/index1.jpg') }}" alt="Kho hàng Gemachem">
+  </div>
+
+  <div class="gallery-item">
+    <img src="{{ url_for('static', filename='img/index2.jpg') }}" alt="Vận chuyển Gemachem">
+  </div>
+</section>
+
+
+<!-- MENU -->
+<header class="header">
+  <div class="menu">
+    <a class="active" href="/">TRANG CHỦ</a>
+    <a href="/gioi-thieu">GIỚI THIỆU</a>
+    <a href="/san-pham">SẢN PHẨM</a>
+    <a href="/dich-vu">DỊCH VỤ</a>
+    <a href="/tin-tuc">TIN TỨC</a>
+
+
+  </div>
+</header>
+
+<!-- BANNER -->
+<section class="home-banner">
+  <h1>CÔNG TY CỔ PHẦN GEMACHEM VIỆT NAM</h1>
+  <p>Chuyên cung cấp hóa chất & phân bón chất lượng cao</p>
+  <a href="/san-pham" class="btn">Xem sản phẩm</a>
+</section>
+
+<!-- GIỚI THIỆU NGẮN -->
+<section class="home-about">
+  <h2>VỀ GEMACHEM</h2>
+  <p>
+    Gemachem Việt Nam là đơn vị chuyên phân phối các sản phẩm hóa chất
+    và phân bón phục vụ nông nghiệp, công nghiệp và môi trường.
+  </p>
+</section>
+
+<!-- SẢN PHẨM TIÊU BIỂU -->
+<section class="home-products">
+  <h2>HÓA CHẤT TIÊU BIỂU</h2>
+  <div class="product-grid">
+    {% for p in chemicals %}
+    <a href="/product/{{ p.id }}" class="product-link">
+      <div class="product-card">
+        <img src="{{ url_for('static', filename=p.img) }}">
+        <p>{{ p.name }}</p>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+
+  <h2>PHÂN BÓN TIÊU BIỂU</h2>
+  <div class="product-grid">
+    {% for p in fertilizers %}
+    <a href="/product/{{ p.id }}" class="product-link">
+      <div class="product-card">
+        <img src="{{ url_for('static', filename=p.img) }}">
+        <p>{{ p.name }}</p>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+</body>
+</html>

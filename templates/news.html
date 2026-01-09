@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Tin tức – Gemachem</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header class="header">
+  <div class="menu">
+    <a href="/">TRANG CHỦ</a>
+    <a href="/gioi-thieu">GIỚI THIỆU</a>
+    <a href="/san-pham">SẢN PHẨM</a>
+    <a href="/dich-vu">DỊCH VỤ</a>
+    <a class="active" href="/tin-tuc">TIN TỨC</a>
+
+  </div>
+</header>
+
+<div class="breadcrumb">
+  <a href="/">Trang chủ</a> > Tin tức
+</div>
+
+<section class="news-page">
+  <h1>TIN TỨC</h1>
+
+  {% for n in news %}
+  <div class="news-item">
+    <h3>
+      <a href="/tin-tuc/{{ n.id }}">{{ n.title }}</a>
+    </h3>
+    <p>{{ n.summary }}</p>
+    <a class="read-more" href="/tin-tuc/{{ n.id }}">Xem chi tiết →</a>
+  </div>
+  {% endfor %}
+</section>
+
+</body>
+</html>
